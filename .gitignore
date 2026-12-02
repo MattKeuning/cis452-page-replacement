@@ -1,0 +1,8 @@
+vmtrace
+test-policies
+short-loop
+short-loop.o
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
